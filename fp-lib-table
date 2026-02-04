@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "NP52N06SLG")(type "KiCad")(uri "${KIPRJMOD}/NP52N06SLG.pretty")(options "")(descr ""))
+  (lib (name "NJU77551F")(type "KiCad")(uri "${KIPRJMOD}/NJU77551F.pretty")(options "")(descr ""))
+)
